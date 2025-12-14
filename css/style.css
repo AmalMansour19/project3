@@ -1,0 +1,169 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.nav-link:focus {
+  outline: 1px solid #ffb300;
+  outline-offset: 1px;
+  border-radius: 5px;
+}
+.w-95{
+  width: 95%;
+}
+
+.carousel-item img{
+    height: 100vh;
+}
+
+.text-warning{
+  color:#000000 !important;
+}
+.text-warning:hover{
+  color:#ffb300 !important;
+  /* background-color: #ff7300 !important; */
+}
+
+
+.login:active .log{
+display: block !important;
+z-index:500 !important;
+}
+
+.cardafter {
+  max-width: 450px !important;
+}
+.custom-card{
+max-width: 300px;
+transform: scale(1.1);
+transition: all .8s;
+cursor: pointer;
+}
+
+.custom-card:hover{
+transition: all .8s;
+transform: scale(.98);
+cursor: pointer;
+}
+
+.cardafter::after{
+  width: 0%;
+  height: 0%;
+  background-color: rgba(251, 238, 207, 0.4);
+  opacity: 0;
+  transition: .8s;
+  content: "";
+  position: absolute;
+}
+.cardafter:hover::after{
+  width: 100%;
+  height: 100%;
+  background-color: rgba(251, 238, 207, 0.4);
+  opacity: 1;
+  transition: .8s;
+  content: "";
+  position: absolute;
+}
+.cardafter::before{
+  width: 0%;
+  height: 0%;
+  bottom: 0%;
+  right: 0%;
+  background-color: rgba(251, 238, 207, 0.4);
+  opacity: 0;
+  transition: .8s;
+  content: "";
+  position: absolute;
+}
+.cardafter:hover::before{
+  width: 100%;
+  height: 100%;
+  bottom: 0%;
+  right: 0%;
+  background-color: rgba(251, 238, 207, 0.4);
+  opacity: 1;
+  transition: .8s;
+  content: "";
+  position: absolute;
+}
+
+
+
+.cards-images-scale{
+  position: relative;
+}
+.clip-slant {
+    overflow: hidden;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 15% 100%);
+    transition: transform 0.4s ease-in-out;
+}
+
+.clip-slant2 {
+    overflow: hidden;
+    position: relative;
+    clip-path: polygon(0 0, 100% 0, 85% 100%, 0 100%);
+    transition: transform 0.4s ease-in-out;
+}
+.special-images{
+  transform: scale(1);
+  transition: .6s;
+  position: relative;
+}
+
+.special-image{
+  transform: scale(1);
+  transition: .6s;
+  position: relative;
+}
+.cards-images-scale:hover .special-images {
+  transform: scale(1.05);
+  transition: .6s;
+}
+.cards-images-scale:hover .special-images {
+  transform: scale(1.05);
+  transition: .6s;
+}
+
+
+
+/* الصورة في الموبايل تاخد العرض كله وتظهر كاملة */
+@media (max-width: 767px) {
+  .special-images {
+    width: 100% !important;
+    height: 200px !important; /* تقدري تزودي أو تقللي */
+    background-size: cover !important;
+    background-position: center !important;
+  }
+
+  .clip-rect, 
+  .clip-slant2, 
+  .clip-slant {
+    clip-path: none !important;
+     overflow: hidden;  /* لإلغاء التقطيع في الموبايل */
+  }
+
+  /* الكارد يبقى كله تحت بعض */
+  .row.g-0 {
+    display: block !important;
+  }
+
+  .col-8 {
+    width: 100% !important;
+  }
+}
+
+
+.subscribescale{
+  transform: scale(1);
+  transition: all .5s;
+  cursor: pointer;
+}
+.subscribescale:hover{
+  transform: scale(1.03);
+  transition: all .5s;
+}
+
+
+.btncolor:hover{
+background-color: #c6ac70 !important;
+}
