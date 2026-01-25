@@ -125,6 +125,21 @@ cursor: pointer;
 }
 
 
+ 
+.card-body .d-flex {
+  margin-top: auto;
+}
+.card-body {
+  display: flex;
+  flex-direction: column;
+
+}
+.cardafter {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+} 
+
 
 /* الصورة في الموبايل تاخد العرض كله وتظهر كاملة */
 @media (max-width: 767px) {
